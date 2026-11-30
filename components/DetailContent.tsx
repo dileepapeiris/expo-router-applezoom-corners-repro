@@ -1,14 +1,18 @@
+import { Link } from 'expo-router';
 import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 const placeholder = require('../assets/placeholder.png');
 
-export function DetailContent() {
+export function DetailContent({ withTarget }: { withTarget: boolean }) {
+  const image = (
+    <View collapsable={false} style={styles.imageWrap}>
+      <Image source={placeholder} style={styles.image} />
+    </View>
+  );
   return (
     <ScrollView style={styles.screen} contentInsetAdjustmentBehavior="never" bounces={false}>
       <View style={styles.backdrop}>
-        <View collapsable={false} style={styles.imageWrap}>
-          <Image source={placeholder} style={styles.image} />
-        </View>
+        {withTarget ? <Link.AppleZoomTarget>{image}</Link.AppleZoomTarget> : image}
       </View>
       <View style={styles.body}>
         <Text style={styles.title}>Detail</Text>
