@@ -16,3 +16,14 @@ npx expo run:ios   # development build, iOS simulator or device
 ```
 
 Tap either card on the List screen and watch the top corners while the zoom settles.
+
+## What the screen shows
+
+| Screen | Content |
+| --- | --- |
+| List | Light background. Two white cards, each with a 160 pt image wrapped in `Link.Trigger` and `Link.AppleZoom`. |
+| Detail (with target) | Dark full-bleed backdrop under a transparent header, a 240 pt copy of the image wrapped in `Link.AppleZoomTarget`, light text below. |
+| Detail (without target) | The same screen without `Link.AppleZoomTarget`, so the whole screen zooms from the card. |
+
+The navigation theme background is transparent and the detail screens use a transparent header,
+as in the app where the issue was seen.
