@@ -1,0 +1,6 @@
+Simulator: iPhone 17 Pro (E203D3F7-1E73-4B58-A9AE-9C889E1E6DCA)
+Runtime: iOS 26.5 (23F77)
+Xcode: 27.2 (27B52)
+macOS: 27.2
+Build: npx expo run:ios (debug, development build)
+Recorded: 11/30/26
