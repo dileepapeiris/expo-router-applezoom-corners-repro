@@ -1,0 +1,9 @@
+08:37:02 screenshot list-at-rest.png
+08:37:06.190 tap device(112,226) mac(841,356) card 1: with Link.AppleZoomTarget
+08:37:09 video zoom-with-target.mp4
+08:37:09 screenshot detail-with-target-at-rest.png
+08:37:11.272 tap device(44,70) mac(792,243) back
+08:37:16.888 tap device(112,463) mac(841,529) card 2: without Link.AppleZoomTarget
+08:37:19 video zoom-without-target.mp4
+08:37:20 screenshot detail-without-target-at-rest.png
+08:37:22.032 tap device(44,70) mac(792,243) back
