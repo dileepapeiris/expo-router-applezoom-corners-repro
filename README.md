@@ -58,3 +58,13 @@ After that window the corners snap square in one frame. The at-rest detail scree
 ![Zoom settling at 1/4 speed](media/zoom-end-slow.gif)
 
 ![Top-left corner, frame by frame](media/corner-frames-with-target.png)
+
+## Likely cause
+
+expo-router hands the push to UIKit's zoom transition: `LinkZoomTransitionEnabler` in
+`expo-router/ios/LinkPreview/LinkZoomTransition.swift` sets
+`controller.preferredTransition = .zoom(options:)`. UIKit keeps a rounded mask on the zoomed
+view while its spring settles, and the destination reaches full size well before the transition
+completes. The previous screen is still behind it, so its light background shows in the corners
+until the mask is removed. The 87 pt intercept matches a device corner radius, not the 12 pt
+radius of the card image, so the mask is UIKit's, not the app's.
