@@ -27,3 +27,16 @@ Tap either card on the List screen and watch the top corners while the zoom sett
 
 The navigation theme background is transparent and the detail screens use a transparent header,
 as in the app where the issue was seen.
+
+## Result
+
+Both zooms were recorded with `xcrun simctl io recordVideo` and every frame was checked with
+`tools/corner-frames.py`: a frame counts as "full size" when the dark backdrop reaches the top
+edge and both side edges, and as "rounded" when a top corner still shows the light list screen.
+
+| Card | Rounded while at full size | Corner intercept |
+| --- | --- | --- |
+| With `Link.AppleZoomTarget` | **37 frames, 0.458 s** | 260 px = 87 pt |
+| Without `Link.AppleZoomTarget` | **41 frames, 0.430 s** | 260 px = 87 pt |
+
+After that window the corners snap square in one frame. The at-rest detail screen is square.
