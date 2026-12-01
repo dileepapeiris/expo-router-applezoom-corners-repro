@@ -40,3 +40,21 @@ edge and both side edges, and as "rounded" when a top corner still shows the lig
 | Without `Link.AppleZoomTarget` | **41 frames, 0.430 s** | 260 px = 87 pt |
 
 After that window the corners snap square in one frame. The at-rest detail screen is square.
+
+## Media
+
+| File | What it is |
+| --- | --- |
+| `media/list-at-rest.png` | List screen before the tap |
+| `media/detail-at-rest.png` | Detail screen once the transition is over (square corners) |
+| `media/zoom-with-target.mp4` | Tap on the first card, real speed |
+| `media/zoom-without-target.mp4` | Tap on the second card, real speed |
+| `media/zoom-end-slow.gif` | Last 0.8 s of the first zoom at 1/4 speed, top of the screen |
+| `media/corner-frames-with-target.png` | Top-left corner of every frame around the end of the first zoom |
+| `media/corner-frames-without-target.png` | The same for the second zoom |
+| `media/taps.txt` | Timestamps of each tap, screenshot and recording |
+| `media/simulator-ios-version.txt` | Simulator, runtime and Xcode versions |
+
+![Zoom settling at 1/4 speed](media/zoom-end-slow.gif)
+
+![Top-left corner, frame by frame](media/corner-frames-with-target.png)
