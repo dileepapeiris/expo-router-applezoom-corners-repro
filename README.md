@@ -68,3 +68,11 @@ view while its spring settles, and the destination reaches full size well before
 completes. The previous screen is still behind it, so its light background shows in the corners
 until the mask is removed. The 87 pt intercept matches a device corner radius, not the 12 pt
 radius of the card image, so the mask is UIKit's, not the app's.
+
+## Notes
+
+- The reporter saw this on the iOS 27.2 simulator (iPhone 18 Pro Max). This run is iOS 26.5
+  (iPhone 17 Pro), so it is not new in iOS 27.
+- Not tested: a physical device, where the display's own rounded corners may hide part of the
+  wedge; an opaque navigation theme background.
+- The two detail screens render the same at rest, so there is one `detail-at-rest.png`.
